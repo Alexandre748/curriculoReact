@@ -8,7 +8,7 @@ export function Contato(){
     <Text style={styles.elemento}> CONTATO </Text>
     <Text style={styles.text}>  E-mail: alexandre.silva796@etec.sp.gov.br:  </Text>
     <Text style={styles.text}>  Telefone: (11) 91010-1010 </Text>
-    <Text style={styles.text}> LinkedIn: linkedin.com/in/PedroLeite </Text>
+    <Text style={styles.text}> LinkedIn: linkedin.com/in/Alexandre </Text>
     </>
           
               
